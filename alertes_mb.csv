@@ -1,11 +1,11 @@
 FEATURE_ID,nom_zone,niveau,nb_alertes,alertes,details,maj
-fea1-1345,m.r. de Wallace-Woodworth incluant Virden Elkhorn et Kenton,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)
-fea1-1346,municipalité de Riverdale incluant Rivers et Wheatland,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)
-fea1-1347,m.r. de Whitehead incluant Alexander et Beresford,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)
-fea1-1348,m.r. de Sifton incluant Oak Lake et Deleau,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)
-fea1-1349,m.r. de Pipestone incluant la rés. ind. Oak Lake,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)
-fea1-1350,municipalité de Souris-Glenwood,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)
-fea1-1352,m.r. d'Elton incluant Forrest,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)
+fea1-1345,m.r. de Wallace-Woodworth incluant Virden Elkhorn et Kenton,Alertes — Rouge,1,Tornade,Avertissement de tornade (rouge) — impact : élevé,2026-12-29 07 h 40 (HAC) [TEST]
+fea1-1346,municipalité de Riverdale incluant Rivers et Wheatland,Alertes — Orange,2,Blizzard + Poudrerie,Avertissement de blizzard (orange) — impact : élevé | Avis de poudrerie (jaune),2026-12-29 07 h 40 (HAC) [TEST]
+fea1-1347,m.r. de Whitehead incluant Alexander et Beresford,Alertes — Jaune,1,Vent,Avertissement de vent (jaune) — impact : modéré,2026-12-29 07 h 40 (HAC) [TEST]
+fea1-1348,m.r. de Sifton incluant Oak Lake et Deleau,Veille — Rouge,1,Orages violents (veille),Veille d'orages violents (rouge) — impact : élevé,2026-12-29 07 h 40 (HAC) [TEST]
+fea1-1349,m.r. de Pipestone incluant la rés. ind. Oak Lake,Veille — Orange,1,Tempête hivernale (veille),Veille de tempête hivernale (orange) — impact : modéré,2026-12-29 07 h 40 (HAC) [TEST]
+fea1-1350,municipalité de Souris-Glenwood,Veille — Jaune,1,Refroidissement éolien (veille),Veille de refroidissement éolien (jaune) — impact : modéré,2026-12-29 07 h 40 (HAC) [TEST]
+fea1-1352,m.r. d'Elton incluant Forrest,Bulletin spécial,1,Bulletin météo,Bulletin météorologique spécial,2026-12-29 07 h 40 (HAC) [TEST]
 fea1-1353,m.r. de Cornwallis à l'ouest de Shilo incluant Chater,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)
 fea1-1354,municipalité d'Oakland-Wawanesa incluant Carroll,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)
 fea1-1355,ville de Brandon,Alertes — Jaune,1,Brouillard (avis),avis de brouillard (jaune) — impact : modéré,2026-12-29 07 h 39 (HAC)

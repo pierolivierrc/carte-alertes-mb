@@ -236,7 +236,7 @@ def construire_detail_alerte(props: dict, niveau: str) -> str:
 
     impact = nettoyer_cellule(props.get("impact_fr"))
     if impact:
-        entete += f" — impact : {impact}"
+        entete += f"<br>Impact : {impact}"
     return entete
 
 

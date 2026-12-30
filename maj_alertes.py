@@ -295,7 +295,7 @@ def main() -> None:
         niveau_max = actives[0]["niveau"]
         nb = len(actives)
         resume_alertes = " + ".join(a["court"] for a in actives)
-        details = " | ".join(a["detail"] for a in actives)
+        details = "<br><br>".join(a["detail"] for a in actives)
 
         lignes_sortie.append(
             [fid, nom_zone, niveau_max, nb, resume_alertes, details, maintenant]

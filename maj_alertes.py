@@ -18,7 +18,28 @@ from pathlib import Path
 # --- Réglages ---
 PROVINCE = "MB"
 DECALAGE_UTC = -5      # UTC-5 toute l'année (sans changement d'heure)
-SUFFIXE_HEURE = "HAC"  # Ou "UTC-5" / "HNC" selon votre norme éditoriale
+SUFFIXE_HEURE = "HNM"  # Heure normale du Manitoba (UTC-5 toute l'année)
+
+MOIS_FR = {
+    1: "janvier",
+    2: "février",
+    3: "mars",
+    4: "avril",
+    5: "mai",
+    6: "juin",
+    7: "juillet",
+    8: "août",
+    9: "septembre",
+    10: "octobre",
+    11: "novembre",
+    12: "décembre",
+}
+
+
+def formater_maj(dt: datetime) -> str:
+    jour = "1er" if dt.day == 1 else str(dt.day)
+    mois = MOIS_FR[dt.month]
+    return f"{jour} {mois} {dt.year} à {dt.hour} h {dt.minute:02d} ({SUFFIXE_HEURE})"
 
 BASE_DIR = Path(__file__).resolve().parent
 FICHIER_REFERENCE = BASE_DIR / "zones_reference.csv"
@@ -256,9 +277,7 @@ def main() -> None:
             }
         )
 
-    maintenant = datetime.now(timezone(timedelta(hours=DECALAGE_UTC))).strftime(
-        f"%Y-%m-%d %H h %M ({SUFFIXE_HEURE})"
-    )
+    maintenant = formater_maj(datetime.now(timezone(timedelta(hours=DECALAGE_UTC))))
 
     lignes_sortie = []
     zones_en_alerte = 0
